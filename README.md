@@ -9,44 +9,32 @@
  ╚══╝╚══╝ ╚═╝  ╚═╝   ╚═╝   ╚═╝  ╚═══╝╚══════╝
 ```
 
-```bash
-$ whoami
-Sardor Omonov
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
+  <br />                                                                                                                                                                    
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />                                                       
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />                                                
+  <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase" />
+  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase" />
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter" />
+  <br />
+  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
+  <img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare" />
+</p>
 
-$ cat about.txt
-All-round developer.
-Building products, exploring algorithms, and understanding how technology works under the hood.
+<p align="center">
+  <a href="https://www.linkedin.com/in/sardor-o31"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://t.me/wayne_14e"><img src="https://img.shields.io/badge/Telegram-Message-26A5E4?logo=telegram&logoColor=white" alt="Telegram" /></a>
+</p>
 
-$ cat current_mission.txt
-- Software engineering
-- Artificial Intelligence & Machine Learning
-- Data Science
-- Problem Solving
-```
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=wayne-14e&show_icons=true&theme=tokyonight&hide_border=true" height="160" alt="GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=wayne-14e&layout=compact&theme=tokyonight&hide_border=true" height="160" alt="Top languages" />
+</p>
 
----
-
-### `// TECH STACK`
-
-**Languages**
-- Python / JavaScript / Bash / SQL / PHP
-
-**Frameworks, databases & tools**
-- React / Next.js / Supabase / Firebase / Jupiter Notebook
-
-**Design & deployment**
-- Vercel / Cloudflare
-
----
-
-### `// CONNECT`
-- [Telegram](t.me/wayne_14e)
-- [LinkedIn](https://www.linkedin.com/in/sardor-o31)
-- Emails: `omonov.s4rdor@yandex.com` // `sardieyeee08@gmail.com`
-
----
-
-```bash
-$ echo "Keep building. Keep learning."
-Keep building. Keep learning.
-```
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=wayne-14e&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+</p>
